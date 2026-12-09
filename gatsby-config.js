@@ -11,6 +11,10 @@ module.exports = {
     author: "Tanner B. Roof",
   },
   plugins: [
+    "gatsby-plugin-image",
+    "gatsby-plugin-sharp",
+    "gatsby-plugin-sass",
+    "gatsby-transformer-sharp",
     "gatsby-plugin-react-helmet",
     {
       resolve: "gatsby-source-contentful",
